@@ -27,6 +27,8 @@ struct ContentView: View {
     private let wordsToGuess = ["SWIFT", "DOG", "CAT"] // All Caps
 
     var body: some View {
+        // Chapter 2: WordGarden
+        
         VStack {
             HStack{
                 VStack(alignment: .leading){
